@@ -1,0 +1,27 @@
+# NAME: Cursor
+# AUTHOR: Auto Generated
+# UPDATED: 2025-01-XX
+# DESCRIPTION: Cursor AI Editor 域名规则
+# TOTAL: 10+
+
+payload:
+  # Cursor 主域名
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,api.cursor.sh
+  - DOMAIN-SUFFIX,app.cursor.sh
+  - DOMAIN-SUFFIX,www.cursor.sh
+  - DOMAIN-SUFFIX,auth.cursor.sh
+  - DOMAIN-SUFFIX,telemetry.cursor.sh
+  - DOMAIN-SUFFIX,updates.cursor.sh
+  
+  # Cursor CDN
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  
+  # Codeium 代码补全服务（Cursor 集成）
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,api.codeium.com
+  - DOMAIN-SUFFIX,www.codeium.com
+  
+  # 关键词匹配（更宽泛的匹配）
+  - DOMAIN-KEYWORD,cursor
+  - DOMAIN-KEYWORD,codeium

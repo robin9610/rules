@@ -1,0 +1,81 @@
+# NAME: Cursor
+# AUTHOR: Robin
+# UPDATED: 2025-12-31
+# DESCRIPTION: Cursor AI Editor 域名规则
+# TOTAL: 10+
+
+payload:
+  # PT
+  - DOMAIN-SUFFIX,dmhy.org,地区选择
+  - DOMAIN-SUFFIX,hhanclub.top,DIRECT
+  - DOMAIN-SUFFIX,gazellegames.net,🇩🇪Dmit-Netcup
+  - DOMAIN-SUFFIX,open.cd,DIRECT
+  - DOMAIN-SUFFIX,pting.club,DIRECT
+  - DOMAIN-SUFFIX,hamster.is,美国
+  - DOMAIN-SUFFIX,sehuatang.net,香港
+  - DOMAIN-SUFFIX,sehuatang.org,美国
+  - DOMAIN-SUFFIX,hdsky.me,美国
+  - DOMAIN-SUFFIX,zmpt.cc,DIRECT
+  - DOMAIN-KEYWORD,hdbits,🇺🇸Dmit|LAX.Pro
+  - DOMAIN-KEYWORD,redacted,DIRECT
+  - DOMAIN-KEYWORD,animebytes,DIRECT
+  - DOMAIN-KEYWORD,pterclub,DIRECT
+  - DOMAIN-KEYWORD,torrentleech,美国
+
+  # Porn
+  - DOMAIN-SUFFIX,javlibrary.com,地区选择
+  - DOMAIN-SUFFIX,mgstage.com,地区选择
+  - DOMAIN-SUFFIX,hscangku.net,地区选择
+  - DOMAIN-SUFFIX,yesjav.info,地区选择
+  - DOMAIN-SUFFIX,faleno.jp,地区选择
+  - DOMAIN-SUFFIX,prestige-av.com,地区选择
+  - DOMAIN-SUFFIX,rookie-av.jp,地区选择
+  - DOMAIN-SUFFIX,nanpa-japan.jp,地区选择
+  - DOMAIN-SUFFIX,hajimekikaku.com,地区选择
+  - DOMAIN-SUFFIX,hhh-av.com,地区选择
+  - DOMAIN-SUFFIX,paycalling.com,DIRECT  # avsex
+  - DOMAIN-KEYWORD,iqqtv,DIRECT
+  - DOMAIN-KEYWORD,airav-wiki,DIRECT
+  - DOMAIN-KEYWORD,love6,DIRECT
+  - DOMAIN-KEYWORD,lulubar,DIRECT
+  - DOMAIN-KEYWORD,fc2,DIRECT
+  - DOMAIN-KEYWORD,fc2club,DIRECT
+  - DOMAIN-KEYWORD,fc2hub,DIRECT
+
+  # 日本代理
+  - DOMAIN-KEYWORD,seesaawiki,日本
+  - DOMAIN-KEYWORD,mgstage,日本
+
+  # 音乐
+  - DOMAIN-KEYWORD,vgmtreasurechest,地区选择
+  - DOMAIN-KEYWORD,vgmsite,地区选择
+  - DOMAIN-SUFFIX,music.apple.com,地区选择
+  - DOMAIN-SUFFIX,qobuz.com,地区选择
+  - DOMAIN-SUFFIX,institut-telecom.fr,地区选择
+  - DOMAIN-SUFFIX,lukechampine.com,地区选择
+  - DOMAIN-SUFFIX,apple.com,地区选择
+  - DOMAIN-SUFFIX,qobuz.com,地区选择
+
+  # 游戏
+  - DOMAIN-SUFFIX,maj-soul.com,DIRECT
+
+  # 我的域名
+  - DOMAIN-SUFFIX,ucuu.de,🇺🇸Dmit|LAX.Pro
+  - DOMAIN-SUFFIX,qqwq.de,🇺🇸Dmit|LAX.Pro
+
+  # 服务器厂商
+  - DOMAIN-KEYWORD,netcup,🇺🇸Dmit.LAX.Pro
+  - DOMAIN-KEYWORD,customercontrolpanel,🇺🇸Dmit.LAX.Pro
+  - DOMAIN-KEYWORD,servercontrolpanel,🇺🇸Dmit.LAX.Pro
+  - DOMAIN-KEYWORD,ovh,香港
+
+  # 其他
+  - DOMAIN-SUFFIX,okx.com,美国
+  - DOMAIN-SUFFIX,golang.org,地区选择
+  - DOMAIN-SUFFIX,chatgptsb.com,香港
+  - DOMAIN-SUFFIX,speedtest.net,地区选择
+  - DOMAIN-SUFFIX,scores24.live,地区选择
+
+
+
+
